@@ -1,0 +1,12 @@
+SELECT 
+utm_source,
+utm_campaign as campaign,
+http_referer as referring_domain,
+COUNT(website_session_id) 
+FROM website_sessions
+WHERE DATE(created_at)<= '2012-04-11'
+GROUP BY utm_source,
+http_referer,
+utm_campaign;
+select * 
+from website_sessions;
